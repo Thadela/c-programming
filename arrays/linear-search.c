@@ -5,7 +5,7 @@ int main()
     int len=sizeof(arr)/sizeof(arr[0]);
     for(int i=0;i<len;i++)
     {
-        for(int j=i+1;j<len-1;j++ )
+        for(int j=i+1;j<len;j++ )
         {
             if(arr[i]>arr[j])
             {
