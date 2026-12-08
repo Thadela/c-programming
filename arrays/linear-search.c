@@ -3,7 +3,7 @@ int main()
 {
     int arr[]={6,2,8,1,9,2,8,4,0};
     int len=sizeof(arr)/sizeof(arr[0]);
-    for(int i=0;i<len;i++)
+    for(int i=0;i<len-1;i++)
     {
         for(int j=i+1;j<len;j++ )
         {
