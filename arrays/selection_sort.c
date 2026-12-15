@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main()
 {
-    int arr[]={6,2,7,9,2,5,9,0};
+    int arr[]={6,2,7,9,2,5,9,0,-1};
     int len=sizeof(arr)/sizeof(arr[0]);
 
     for(int i=0;i<len-1;i++)
