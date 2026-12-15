@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main()
 {
-    int arr[]={6,2,7,9,2,5,9};
+    int arr[]={6,2,7,9,2,5,9,0};
     int len=sizeof(arr)/sizeof(arr[0]);
 
     for(int i=0;i<len;i++)
@@ -21,4 +21,3 @@ int main()
         printf("%d ",arr[i]);
     }
     return 0;
-}
