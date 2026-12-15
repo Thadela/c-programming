@@ -1,3 +1,4 @@
+// this code say how the sorting an array in N(O^2) 
 #include <stdio.h>
 int main()
 {
