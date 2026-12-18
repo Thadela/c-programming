@@ -1,0 +1,33 @@
+struct node *k_reverse(struct node *head,int num)
+{
+    if(head==NULL || num<=0)
+    {
+        return head;
+    }
+    struct node *temp=head;
+    int count=0;
+
+    while(temp!=NULL && count<num)
+        {
+            temp=temp->link;
+            count++;
+        }
+    if( count<num )
+    {
+        return head;
+    }
+    struct node *ptr=head;
+    struct node *prev=NULL;
+    struct node *next=NULL;  
+    count=0;
+    while(ptr!=NULL && count<num)
+        {
+            next=ptr->link;
+            ptr->link=prev;
+            prev=ptr;
+            ptr=next;
+            count++;
+        }
+    head->link=k_reverse(ptr,num );
+    return prev;
+}
