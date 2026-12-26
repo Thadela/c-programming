@@ -3,5 +3,6 @@ int main()
 {
     printf("hello world\n");
     printf("hello chandu\n");
+    printf("hello all\n");
     return 0;
 }
