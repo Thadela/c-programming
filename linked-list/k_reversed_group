@@ -1,3 +1,11 @@
+#include <stdio.h>
+#include <stdlib.h>
+struct node
+{
+    int data;
+    struct node *link;
+};
+
 struct node *k_reverse(struct node *head,int num)
 {
     if(head==NULL || num<=0)
